@@ -3,6 +3,8 @@
 A single-file, dependency-free landing page for a fictional AI sales-agent SaaS, built as a faithful
 reconstruction of a Dribbble concept shot and then extended with a procedural, living background.
 
+### [→ View it live](https://isha-das-06.github.io/leadpilot-ai-landing/)
+
 **One file. No build step. No frameworks. No animation libraries.** Open `index.html` and it runs.
 
 ```
@@ -138,7 +140,7 @@ Type is set light throughout: display sizes at weight 300, body at 400, nothing 
 ## Running it
 
 ```bash
-git clone <this-repo>
+git clone https://github.com/Isha-Das-06/leadpilot-ai-landing.git
 cd leadpilot-ai-landing
 start index.html        # Windows
 open  index.html        # macOS
